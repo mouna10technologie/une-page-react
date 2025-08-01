@@ -1,0 +1,6 @@
+.div_email {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  margin: 5px;
+}

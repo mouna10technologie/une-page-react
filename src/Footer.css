@@ -1,0 +1,10 @@
+.div_footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer {
+  background-image: url("https://wallpapercave.com/wp/wp2987144.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

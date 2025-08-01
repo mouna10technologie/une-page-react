@@ -1,0 +1,7 @@
+.div_CardContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 200px;
+  flex-wrap: wrap;
+  margin-bottom: 150px;
+}

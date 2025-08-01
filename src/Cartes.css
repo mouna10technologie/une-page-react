@@ -1,0 +1,14 @@
+.div_carte {
+  width: 300px;
+  height: 300px;
+  border-style: inset;
+  margin: 5px;
+  text-align: center;
+  border-radius: 50%;
+  gap: 8px;
+}
+
+.image_carte {
+  border-radius: 4%;
+  border-style: outset;
+}

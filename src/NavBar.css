@@ -1,0 +1,16 @@
+ul {
+  display: flex;
+  justify-content: space-around;
+
+  margin: 3px;
+  gap: 2px;
+  list-style: none;
+}
+
+li {
+  margin: 20px;
+  color: white;
+}
+a {
+  color: white;
+}
